@@ -1,0 +1,38 @@
+﻿@model MvcComicsDocker.Models.Comic
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Comic</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post"">
+            
+            <div class="form-group">
+                <label class="control-label">Nombre</label>
+                <input name="nombre" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label class="control-label">Imagen</label>
+                <input name="imagen" class="form-control" />
+            </div>
+            <div class="form-group">
+                <button class="btn btn-success">Crear</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<h4>@ViewData["MENSAJE"]</h4>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
